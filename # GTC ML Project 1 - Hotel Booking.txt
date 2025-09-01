@@ -1,0 +1,32 @@
+# GTC ML Project 1 - Hotel Booking Data Cleaning & Preprocessing
+
+## Objective
+Prepare the `hotel_bookings.csv` dataset for machine learning by performing
+data cleaning, feature engineering, and preprocessing.
+
+## Steps
+1. **Exploratory Data Analysis (EDA)**  
+   - Summary statistics, missing values visualization, outlier detection.
+
+2. **Data Cleaning**  
+   - Handled missing values (`company`, `agent`, `country`, `children`).  
+   - Removed duplicates.  
+   - Capped extreme outliers in `adr`.  
+   - Fixed data types for date columns.  
+
+3. **Feature Engineering & Preprocessing**  
+   - Created new features: `total_guests`, `total_nights`, `is_family`.  
+   - Encoded categorical variables with One-Hot and frequency encoding.  
+   - Removed data leakage columns (`reservation_status`, `reservation_status_date`).  
+   - Split dataset into training (80%) and testing (20%).  
+
+## Deliverables
+- `project1_notebook.ipynb`: Google Colab notebook with full workflow.  
+- `hotel_bookings.csv`: Original dataset.  
+- `train_preprocessed.csv`, `test_preprocessed.csv`: Generated cleaned datasets.  
+
+## Tools Used
+- Python, Pandas, NumPy, Matplotlib, Seaborn, Missingno, Scikit-learn.
+
+---
+Project completed as part of GTC Machine Learning Bootcamp.
